@@ -88,7 +88,7 @@ def test_file_write(mock_api):
         }
     }
     
-    test_file=mock_open()
+    test_file = mock_open(read_data="[]")
     with patch("builtins.open",test_file):
         weather_api.run_pipeline()
     
