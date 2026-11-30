@@ -23,6 +23,17 @@ jobs:
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements.txt
-
+      
+      - name: Create test configuration
+        run: |
+          mkdir -p config
+          cat > config/locations.json << 'EOF'
+          {
+            "Toronto": {
+              "latitude": 43.6532,
+              "longitude": -79.3832
+            }
+          }
+          EOF
       - name: Run tests
         run: python -m pytest -v
