@@ -10,3 +10,5 @@ pytest==9.2.0
 pytest-cov==7.1.0
 requests==2.34.2
 urllib3==2.8.0
+pyspark
+python-dotenv
