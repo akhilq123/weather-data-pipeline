@@ -34,19 +34,19 @@ jobs:
               "longitude": -79.3832,
               "timezone": "America/Toronto"
             },
-            "Toronto": {
-              "latitude": 43.6532,
-              "longitude": -79.3832,
+            "Toronto2": {
+              "latitude": 43,
+              "longitude": -79,
               "timezone": "America/Toronto"
             },
-            "Toronto": {
-              "latitude": 43.6532,
-              "longitude": -79.3832,
+            "Toronto3": {
+              "latitude": 42,
+              "longitude": -73,
               "timezone": "America/Toronto"
             },
-            "Toronto": {
-              "latitude": 43.6532,
-              "longitude": -79.3832,
+            "Toronto4": {
+              "latitude": 42,
+              "longitude": -80,
               "timezone": "America/Toronto"
             }
           }
