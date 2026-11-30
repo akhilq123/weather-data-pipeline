@@ -8,6 +8,7 @@ logging.basicConfig(
      format="%(asctime)s - %(levelname)s - %(message)s"
 )
 
+from src.transform.weather_validation import validate_weather
 
 locations = {
     "Toronto": {
@@ -53,15 +54,8 @@ record2 = {
     "date": "2026-11-24"
 }
 
-def validate_weather(record):
-    if record["location"] is not None and record["date"] is not None and \
-        record["temperature_max"]>=record["temperature_min"] \
-        and record["precipitation"]>=0 and record["wind_speed_max"]>=0:
-        return True
-    else:
-         return False
 
-if __name__=="__main__":
+def run_pipeline():
     weather_records=[]
     raw_weather_records=[]
     valid_records=[]
@@ -102,4 +96,6 @@ if __name__=="__main__":
 
     logging.info("Valid records = %s",len(valid_records))
     logging.info("Invalid records = %s",len(invalid_records))
-    
+
+if __name__=="__main__":
+    run_pipeline()
